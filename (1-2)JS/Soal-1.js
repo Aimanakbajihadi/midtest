@@ -21,5 +21,11 @@
 
 
 
+let alas = 10;
+let tinggi = 5;
+let luas = (alas * tinggi) / 2;
 
+console.log("Alas: " + alas);
+console.log("Tinggi: " + tinggi);
+console.log("Luas segitiga: " + luas);
 

@@ -1,0 +1,24 @@
+/* selector tag */
+body {
+    background-color: #f0f8ff;
+}
+
+/* selector tag */
+h1 {
+    color: blue;
+}
+
+/* selector class */
+.paragraf1 {
+    color: red;
+}
+
+/* selector id */
+#paragraf2 {
+    color: green;
+}
+
+/* selector universal */
+* {
+    font-family: Arial, sans-serif;
+}

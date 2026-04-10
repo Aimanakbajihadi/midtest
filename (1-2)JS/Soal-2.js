@@ -25,15 +25,17 @@
 
 //Tambahkan data kalian kedalam variable VALUE
 //Jangan ubah variable NAME
-const name = "";
-const age = "";
-const grade = "";
+const name = "aiman";
+const age = 17;
+const grade = 100;
 
 
 //Fix this function
-function introduction(nama, umur, kelas) {
-    console.log("Hello nice to meet you, im ???, my age is ???, and right now im on ??? grade");
+function introduction(name, age, grade) {
+   console.log(`Hello nice to meet you, im ${name}, my age is ${age}, and right now im on ${grade} grade`);
 }
+
+introduction(name, age, grade);
 
 /**
  * -----------------------------------------------------------------------------------------------------------------------------------
@@ -46,13 +48,13 @@ function introduction(nama, umur, kelas) {
  * 
 */
 
-const programingLanguage = ["JS", "HTML", "CSS", "Java", "C++", "C#", "PHP", "Python", "Angular", "XML"];
+// const programingLanguage = ["JS", "HTML", "CSS", "Java", "C++", "C#", "PHP", "Python", "Angular", "XML"];
 
-// fix this logic
-for (let i = 0; i > 1; i) {
-    console.log("I LOVE (every item on the array)");
+// // fix this logic
+// for (let i = 0; i > 1; i) {
+//     console.log("I LOVE (every item on the array)");
     
-}
+// }
 
 
 /**
